@@ -6,12 +6,15 @@ The schema library requires that the form elements are wrapped in a single JSON 
 **Example**
 ```
 {
+  "version": "2.0.0",
   "type": "object",
   "properties": {
     <YOUR SCHEMA GOES HERE>
   }
 }
 ```
+
+_Note: it is important to include the JSF version that you are using at the top level of your schema._
 
 ### Order
 The form elements will be displayed in the order that they appear in the schema.

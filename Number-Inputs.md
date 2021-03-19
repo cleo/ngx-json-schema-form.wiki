@@ -10,7 +10,7 @@ Number inputs support integers and floating-point numbers.
 |isReadOnly|boolean|This property indicates that the input control cannot be changed by the user. Any data within a readonly field will not be returned upon form submission.|`"isReadOnly": true`|
 |isHidden|boolean|This flag will hide the element from the view of the user. However, this can still be programmatically set.|`"isHidden": true`|
 |exclusiveMaximum|integer|Indicates that only values which are strictly less than this number are valid.|`"exclusiveMaximum": 100`|
-|exclusiveMinimum|integer|Indicates that only values which are strictly greater than this number are valid. The default is zero.|`"exclusiveMinimum": -1`|
+|exclusiveMinimum|integer|Indicates that only values which are strictly greater than this number are valid.|`"exclusiveMinimum": -1`|
 |maximum|integer|Indicates that only values which are less than or equal to this number are valid.|`"maximum": 100`|
 |minimum|integer|Indicates that only values which are strictly greater than or equal to this number are valid.|`"minimum": 0`|
 |* = required property|
@@ -25,6 +25,9 @@ Number inputs support integers and floating-point numbers.
     than zero."
 }
 ```
+
+## Number Input Validation
+Please note that if neither `exclusiveMinimum` nor `minimum` are specified in the schema, an exclusiveMinimum value of 0 will be set.
 
 ## [Revision History](https://github.com/cleo/ngx-json-schema-form/blob/master/CHANGELOG.md)
 ### 2.0.4

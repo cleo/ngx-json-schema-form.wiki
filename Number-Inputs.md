@@ -30,7 +30,7 @@ Number inputs support integers and floating-point numbers.
 Please note that if neither `exclusiveMinimum` nor `minimum` are specified in the schema, an exclusiveMinimum value of 0 will be set.
 
 ## [Revision History](https://github.com/cleo/ngx-json-schema-form/blob/master/CHANGELOG.md)
-### 2.0.4
+### 2.1.0
 * **Enhancement** Added the ability to define exclusiveMaximum, exclusiveMinimum, maximum, and minimum
 ### 2.0.0
 * **Breaking Change:** Changed "number" keyword to "integer" to reflect actual functionality.

@@ -112,7 +112,7 @@ When the button is clicked, the JSF will emit a custom event containing an event
 
 
 ## [Revision History](https://github.com/cleo/ngx-json-schema-form/blob/master/CHANGELOG.md)
-### 2.0.4
+### 2.1.0
 * **Enhancement** Added the ability to define a pattern
 
 ### 2.0.0

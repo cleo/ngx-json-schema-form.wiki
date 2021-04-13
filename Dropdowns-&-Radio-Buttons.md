@@ -37,9 +37,7 @@ If no value is passed in, the first value will be selected by default.
 ```
 
 ## Dropdown Format
-Dropdowns can be required or not required. 
-
-If no values are passed in, the form will display "Select an option..." by default. If the dropdown is required, then the default option will be hidden once the user has selected a value. If the dropdown is not required, the default option will always be present.
+Dropdowns will always be required.
 
 **Example**
 ```
@@ -60,6 +58,8 @@ If no values are passed in, the form will display "Select an option..." by defau
 ```
 
 ## [Revision History](https://github.com/cleo/ngx-json-schema-form/blob/master/CHANGELOG.md)
+### 3.0.0
+* **Breaking Change:** Enums are always required regardless of display type
 ### 2.0.0
 * **Enhancement:** Added the ability to make a control readonly
 * **Enhancement:** Added the ability to hide a form control

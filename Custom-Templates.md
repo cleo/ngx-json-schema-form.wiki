@@ -1,5 +1,5 @@
 Custom Templates can be displayed within the JSF by using a template object in the schema. 
-The template must be declared at the same level as the JSF component and an object containing a reference to the teplate must be passed into the JSF component using the `[templates]` binding. 
+The template must be declared at the same level as the JSF component and an object containing a reference to the template must be passed into the JSF component using the `[templates]` binding. 
 
 JSF will communicate that the template component has changed via the `(templateEvent)` output. This event will return an object with the name of the template followed by a list of the template paths with their current value in JSF and the formControl. This formControl can be used to update the values stored in JSF when a change occurs. 
 

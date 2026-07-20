@@ -7,6 +7,7 @@ Tables are displayed by an edit button labeled with the number of values in the 
 |helpText|String|Will display as an information icon next to the form element. The provided string will display when the user hovers over the icon.|`"helpText": "This is help text that can be very long."`|
 |tooltip|String|The tooltip that will display when hovering over the form element.|`"tooltip": "Tool tip for the form element."`|
 |isHidden|boolean|This flag will hide the element from view of the user. However, this can still be programmatically set.|`"isHidden": true`|
+| fixedRows | boolean | Renders the table as a fixed list. When true, existing rows cannot be added to or deleted (the "Add" input row and the delete checkboxes/select-all are hidden), but their cells remain editable. Defaults to false. | "fixedRows": true |
 |*items|object|A list of properties that an array value can contain. Supported types are: text, checkbox, and dropdown. |`"items": { "properties": {"dogName": { "name": "Dog Name", "type": "string"}, "breed": { "name": "Breed", "type": "string"}}}`|
 |* = required property|
 
